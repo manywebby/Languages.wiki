@@ -4,7 +4,7 @@
 
 These are some of the things you need to revise for to achieve good marks on latin:
 * Vocabulary
-* Verb tenses
+* Verb tenses - imperfect and perfect
 * Verb infinitives
 * Superlative adjectives
 * Prepositions
