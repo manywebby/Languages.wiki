@@ -3,9 +3,9 @@
 `25 March 2026`
 
 These are some of the things you need to revise for to achieve good marks on latin:
-Vocabulary
-Verb tenses
-Verb infinitives
-Superlative adjectives
-Prepositions
-Forming questions and saying 'and'
+* Vocabulary
+* Verb tenses
+* Verb infinitives
+* Superlative adjectives
+* Prepositions
+* Forming questions and saying 'and'
